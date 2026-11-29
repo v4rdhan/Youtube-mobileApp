@@ -8,6 +8,12 @@
     <string name="channels">Channels</string>
     <string name="library">Library</string>
     <string name="watch_shorts">Watch Shorts</string>
+    <string name="play_from_url">Play from URL</string>
+    <string name="video_url">Video URL</string>
+    <string name="video_url_formats">Paste an HTTPS link to a video file or HLS stream (.m3u8).</string>
+    <string name="video_url_invalid">Enter a valid HTTPS video URL.</string>
+    <string name="play_video_url">Play</string>
+    <string name="video_url_failed">Couldn’t play this video. Check the link and your connection, then try again.</string>
     <string name="library_detail">Your videos, ready when you are.</string>
     <string name="shorts">Shorts</string>
     <string name="saved">Saved</string>

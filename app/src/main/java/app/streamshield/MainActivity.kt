@@ -482,6 +482,11 @@ class MainActivity : AppCompatActivity() {
         column.addView(button(R.string.watch_shorts) { navigate(YouTubeUrls.SHORTS) }.apply {
             setIconResource(R.drawable.ic_shorts)
         }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(12) })
+        column.addView(button(R.string.play_from_url) {
+            startActivity(Intent(this, UrlPlayerActivity::class.java))
+        }.apply {
+            setIconResource(R.drawable.ic_playback)
+        }, LinearLayout.LayoutParams(-2, -2).apply { topMargin = dp(8) })
         column.addView(label(getString(R.string.saved_title), com.google.android.material.R.style.TextAppearance_Material3_TitleLarge), sectionSpace())
         val videos = savedVideos.all()
         if (videos.isEmpty()) {
